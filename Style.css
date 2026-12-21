@@ -1,0 +1,129 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page header */
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    margin: 10px 0 0;
+    font-size: 16px;
+}
+
+/* Main content */
+main {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+/* Calculator and result sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #17365d;
+    margin-top: 0;
+    font-size: 22px;
+}
+
+/* Input labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 6px;
+}
+
+/* Input fields */
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: white;
+    color: #333333;
+}
+
+input:focus {
+    outline: none;
+    border-color: #17365d;
+    box-shadow: 0 0 5px rgba(23, 54, 93, 0.3);
+}
+
+/* Calculate button */
+button {
+    width: 100%;
+    background-color: #17365d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 14px;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #24538c;
+}
+
+/* Estimation result */
+#result {
+    background-color: #eaf2f8;
+    padding: 15px;
+    border-left: 4px solid #17365d;
+    border-radius: 5px;
+    line-height: 1.6;
+}
+
+/* Page footer */
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    main {
+        margin: 15px auto;
+    }
+}
