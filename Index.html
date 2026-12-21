@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Cost Estimator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Construction Cost Estimator</h1>
+        <p>Estimate construction materials and costs.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Block Quantity Calculator</h2>
+
+            <form id="block-form">
+
+                <label for="wall-length">Wall Length (m)</label>
+                <input type="number" id="wall-length"
+                       min="0.01" step="any" required>
+
+                <label for="wall-height">Wall Height (m)</label>
+                <input type="number" id="wall-height"
+                       min="0.01" step="any" required>
+
+                <label for="block-length">Block Length (mm)</label>
+                <input type="number" id="block-length"
+                       value="450" min="1" required>
+
+                <label for="block-height">Block Height (mm)</label>
+                <input type="number" id="block-height"
+                       value="225" min="1" required>
+
+                <label for="block-price">Price per Block (NGN)</label>
+                <input type="number" id="block-price"
+                       min="0" step="any" required>
+
+                <button type="submit">Calculate</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Estimation Result</h2>
+            <p id="result">Enter your wall dimensions to calculate.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Construction Cost Estimator</p>
+    </footer>
+
+</body>
+</html>
